@@ -42,11 +42,11 @@ Lingsch, L., Kissas, G., **Jakubik, J.**, Mishra, S. (2026).
 
 *Novel approach to discrete tokenization for physical sciences data, enabling high-fidelity reconstruction.*
 
-### SIMPLER: Efficient Foundation Model Adaptation via Similarity-Guided Layer Pruning for Earth Observation
-Barreiro, V., **Jakubik, J.**, Argüello, F., Heras, DB. (2026).
-**ECCV 2026** | [Paper](https://arxiv.org/pdf/2603.19873)
+### TerraMesh-Masks: Open-Vocabulary Segmentation for Earth Observation
+Blumenstiel, B., Devimeux, H., **Jakubik, J.**, Schindler, K. (2026).
+**NeurIPS 2026** | [Paper](https://openreview.net/forum?id=YaQSEoAs6p) | [Code](https://github.com/IBM/TerraMesh-Masks) | [HuggingFace](https://huggingface.co/datasets/ibm-esa-geospatial/TerraMesh-Masks)
 
-*Similarity-guided layer pruning for efficient adaptation of foundation models to Earth observation tasks.*
+*Large-scale open-vocabulary segmentation dataset for Earth observation with 16M binary masks paired with nine million multimodal TerraMesh samples, enabling language-driven segmentation beyond fixed label sets.*
 
 ### Quantizing Space and Time: Fusing Time Series and Images for Earth Observation
 Basile, G., **Jakubik, J.**, Blumenstiel, B., Brunschwiler, T., Moreno, JB. (2025).

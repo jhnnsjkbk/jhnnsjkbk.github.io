@@ -1,4 +1,5 @@
 ---
+published: false
 layout: page
 title: Local Off-Grid Weather Forecasting
 description: Multi-modal Earth observation data for weather prediction in remote areas

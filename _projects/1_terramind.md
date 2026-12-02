@@ -3,14 +3,14 @@ layout: page
 title: TerraMind
 description: Large-scale Generative Multimodality for Earth Observation
 img: assets/img/terramind.png
-importance: 1
-category: quantization
+importance: 2
+category: earth observation
 related_publications: true
 ---
 
 ## TerraMind: Large-scale Generative Multimodality for Earth Observation
 
-TerraMind is a groundbreaking multimodal foundation model designed specifically for Earth observation tasks. Published at **ICCV 2025**, this project represents a significant advancement in combining vision and language understanding for geospatial applications.
+TerraMind is the first any-to-any generative, multimodal foundation model for Earth observation. Published at **ICCV 2025** and developed together with ESA Φ-lab and FZ Jülich, it learns jointly across optical and radar imagery, elevation, land cover, vegetation indices, captions, and geolocation.
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
@@ -20,17 +20,18 @@ TerraMind is a groundbreaking multimodal foundation model designed specifically 
 
 ### Key Features
 
-- **Multimodal Architecture**: Seamlessly integrates visual and textual information for comprehensive Earth observation analysis
-- **Large-scale Pretraining**: Trained on massive datasets of satellite imagery and associated metadata
-- **Generative Capabilities**: Can generate descriptions, answer questions, and provide insights about Earth observation data
-- **Open Source**: Full implementation available on GitHub with pre-trained models on HuggingFace
+- **Multimodal Architecture**: Dual-scale early fusion of token- and pixel-level representations across nine geospatial modalities (Sentinel-1 SAR, Sentinel-2 optical, DEM, land use/land cover, NDVI, captions, and geolocation)
+- **Large-scale Pretraining**: Trained on 500B tokens from TerraMesh, a dataset of ~9M globally distributed, spatiotemporally aligned multimodal samples
+- **Generative Capabilities**: Any-to-any generation between modalities (e.g., radar → optical, optical → land cover), and *Thinking-in-Modalities* (TiM) — generating an intermediate modality at fine-tuning or inference time to improve predictions
+- **Open Source**: Four model sizes (tiny, small, base, large) under Apache-2.0, with code on GitHub, weights on HuggingFace, and fine-tuning via TerraTorch
 
 ### Impact
 
-- **185+ Citations** within months of publication
-- Featured at ICCV 2025, one of the top computer vision conferences
-- Collaboration with NASA and ESA for planetary observation applications
-- Used in climate impact assessment and natural hazard detection
+- **Best average performance on the PANGAEA benchmark** (59.57 mIoU for TerraMind-L vs. 55.29 for the next-best foundation model) — and the only foundation model to outperform the U-Net baseline
+- **Thinking-in-Modalities** improves flood mapping on Sen1Floods11 from 68.00 to 72.25 water IoU by generating land cover as an intermediate modality
+- **Zero-shot and few-shot**: 69.75 IoU for zero-shot water mapping; 70.83% 1-shot 5-way accuracy on EuroSAT (vs. 61.06% for Prithvi 2.0)
+- **190+ Citations** and featured at ICCV 2025, one of the top computer vision conferences
+- Developed with ESA Φ-lab and FZ Jülich (FAST-EO); fine-tuned versions are used for flood and wildfire mapping
 
 ### Resources
 
@@ -72,6 +73,20 @@ TerraMind is a groundbreaking multimodal foundation model designed specifically 
     <div class="resource-content">
       <h4>Pre-trained Models</h4>
       <p>huggingface.co/ibm-esa-geospatial</p>
+    </div>
+  </a>
+
+  <a href="https://huggingface.co/datasets/ibm-esa-geospatial/TerraMesh" class="resource-card" target="_blank">
+    <div class="resource-content">
+      <h4>TerraMesh Dataset</h4>
+      <p>~9M multimodal pretraining samples (CVPR EarthVision 2025)</p>
+    </div>
+  </a>
+
+  <a href="https://github.com/IBM/terratorch" class="resource-card" target="_blank">
+    <div class="resource-content">
+      <h4>Fine-tuning (TerraTorch)</h4>
+      <p>github.com/IBM/terratorch</p>
     </div>
   </a>
 </div>

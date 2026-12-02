@@ -2,6 +2,7 @@
 layout: page
 permalink: /students/
 title: Selected Students
+nav_title: Mentorship
 description: 
 nav: true
 nav_order: 5

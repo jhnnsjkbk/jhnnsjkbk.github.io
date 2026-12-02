@@ -56,10 +56,6 @@ In summer 2023, my contributions on pioneering deep learning to accelerate scien
 
 Our paper on the interdependence of reliance behavior and accuracy in AI-assisted decision-making got awarded with the best paper award at HHAI'23! [Paper](https://arxiv.org/pdf/2304.08804.pdf) | [Ranking](https://hhai-conference.org/2023/accepted-papers/)
 
-**Best Paper Award Nomination at WI (2023)**
-
-Our paper on improving the efficiency of human-in-the-loop systems was nominated for the best paper award at WI'23 and selected for a thought-provoking session. [Nomination](https://wi2023.de/en/best-paper-nominations/)
-
 ---
 
 ## Invited Talks

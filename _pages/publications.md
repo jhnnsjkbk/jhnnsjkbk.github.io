@@ -11,10 +11,9 @@ Together with a range of amazing co-authors, I have published
 - **75+ Publications** including conference papers, journal articles, and preprints
 - **20+ Conference Papers** at top-tier venues (NeurIPS, ICCV, ECCV, CVPR, ICLR, AAAI, IJCAI, ECML)
 - **10+ Journal Publications** in high-impact journals (JAIR, EJOR, POM, BISE, IEEE GRSM)
-- **1750+ Citations** on Google Scholar
-- **h-index: 20** | **i10-index: 27**
+- **2000+ Citations** on Google Scholar
+- **h-index: 21** | **i10-index: 28**
 - **Best Paper Award** at HHAI 2023
-- **Best Paper Nomination** at WI 2023
 
 For a complete and up-to-date list of publications, please visit my [Google Scholar profile](https://scholar.google.com/citations?user=Bz3X5pQAAAAJ&hl=en).
 

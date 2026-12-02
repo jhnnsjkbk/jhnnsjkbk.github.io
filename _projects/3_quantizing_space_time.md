@@ -1,4 +1,5 @@
 ---
+published: false
 layout: page
 title: Quantizing Space and Time
 description: Fusing time series and images for Earth observation

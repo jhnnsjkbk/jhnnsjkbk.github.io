@@ -1,11 +1,11 @@
 ---
 layout: cv
 permalink: /cv/
-title: cv
-nav: false
-nav_order: 2
+title: CV
+nav: true
+nav_order: 6
 cv_pdf: # example_pdf.pdf
-description: Research Scientist @ IBM Research Europe
+description: Member of Technical Staff @ IBM Research Europe
 toc:
   sidebar: left
 ---

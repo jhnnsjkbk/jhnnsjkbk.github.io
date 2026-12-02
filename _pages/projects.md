@@ -1,10 +1,10 @@
 ---
 layout: page
-title: projects
+title: Projects
 permalink: /projects/
 description: In the past year, I have both led and contributed to a range of interesting projects at the intersection of deep learning, quantum computing, learned quantization, weather modeling and Earth observation. Below, I'm providing a brief overview of the major works.
 nav: true
-nav_order: 2
+nav_order: 3
 display_categories: [quantum, quantization, weather]
 horizontal: false
 ---

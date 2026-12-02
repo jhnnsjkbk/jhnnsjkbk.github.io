@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /students/
-title: students
+title: Selected Students
 description: 
 nav: true
 nav_order: 5
@@ -16,33 +16,23 @@ I've had the privilege to work with outstanding students who have done amazing w
 
 **Bogdan Raonic** — PhD thesis at **ETH Zurich AI Center** -- Mentorship (ongoing)
 
-**Imelda Romero** — Post-doc internship from **EPFL** -- Internship supervision (ongoing)
+**Mathurin Verclytte** — M.Sc. thesis from **EPFL** on graph decomposition -- Thesis supervision (ongoing)
 
 ---
-**Hugues Devimeux** — MSc thesis at ETH Zurich -- Thesis co-supervision → Research Engineer at **Mistral AI**
+**Imelda Romero** — Post-doc internship from EPFL -- Internship supervision → Research Scientist at **IBM Research**
 
-**Nazar Puriy** — MSc thesis at ETH Zurich -- Thesis co-supervision
+**Hugues Devimeux** — MSc thesis at ETH Zurich -- Thesis co-supervision → Applied AI Engineer at **Mistral AI**
 
-**Felix Yang** — M.Sc. thesis at ETH Zurich/IBM Research → Research Engineer at **NVIDIA**
+**Nazar Puriy** — MSc thesis at ETH Zurich -- Thesis co-supervision → Data Scientist at **Entirely**
+
+**Felix Yang** — M.Sc. thesis at ETH Zurich/IBM Research → Solutions Architect at **NVIDIA**
 
 **Gianfranco Basile** — M.Sc. thesis at ETH Zurich/IBM Research → PhD student at **EPFL**
 
 **Benedikt Blumenstiel** — M.Sc. thesis at KIT → Research Engineer at **IBM Research**
 
-**Isabelle Wittmann** — M.Sc. thesis at ETH Zurich (co-supervisor) → Research Engineer at **IBM Research**
+**Isabelle Wittmann** — M.Sc. thesis at ETH Zurich (co-supervisor) → Research Engineer at **IBM Research** & PhD student at **University of Zurich**
 
-**Joshua Holstein** — M.Sc. thesis at KIT → PhD student at **KIT**
-
-**Niklas Kopp** — M.Sc. thesis at KIT → Client Engineering at **IBM**
+**Joshua Holstein** — M.Sc. thesis at KIT → Postdoctoral Researcher at **KIT** (Ph.D. 2026)
 
 **Daniel Weber** — M.Sc. thesis at KIT → **Boston Consulting Group**
-
-**Sinan Glagau** — M.Sc. thesis at KIT → **Deloitte Consulting**
-
----
-
-**Nicolas Wehrli** — B.Sc. thesis at ETH Zurich → **ETH Zurich**
-
-**Silvan Jödicke** — B.Sc. thesis at ETH Zurich → **ETH Zurich**
-
-**Luca Reutter** — B.Sc. thesis at KIT → **KPMG**

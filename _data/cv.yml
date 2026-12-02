@@ -4,16 +4,25 @@
     - name: Full Name
       value: Johannes Jakubik
     - name: Role
-      value: Research Scientist — Modeling & Algorithms for Impact
+      value: Member of Technical Staff (Lead Research Scientist) — Modeling & Algorithms for Impact
     - name: Location
       value: Zürich, Switzerland
 
 - title: Experience
   type: time_table
   contents:
+    - title: Member of Technical Staff (Lead Research Scientist)
+      institution: IBM Research Europe — Modeling & Algorithms for Impact
+      year: January 2026 – ongoing
+      location: Zürich, Switzerland
+      description:
+        - Co‑leading work at the intersection of deep learning, quantum computing, and physical systems.
+        - Deep learning to reduce classical overhead in quantum optimization (e.g., learned QAOA angles validated on IBM quantum hardware).
+        - Co‑lead for IBM Research activities on deep learning for our planetary system with NASA, ESA, and the EU Horizon program.
+
     - title: Research Scientist
       institution: IBM Research Europe
-      year: March 2025 – ongoing
+      year: March 2025 – December 2025
       location: Zürich, Switzerland
       description:
         - Technical lead for multimodal generative modeling focusing on pretraining and scaling; co‑lead for IBM Research activities on deep learning for planetary observations.

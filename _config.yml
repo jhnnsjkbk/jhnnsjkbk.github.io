@@ -9,7 +9,7 @@ last_name: Jakubik
 contact_note: >
   Feel free to reach out!
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Research Scientist @ IBM Research Europe - Modeling & Algorithms for Impact, Deep Learning for Earth Observation
+  Member of Technical Staff & Lead Research Scientist @ IBM Research Europe - Modeling & Algorithms for Impact, Deep Learning for Earth Observation
 footer_text: >
 keywords: machine-learning, deep-learning, earth-observation, climate-ai, geospatial-ai, research # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
@@ -47,7 +47,7 @@ navbar_fixed: true
 footer_fixed: true
 search_enabled: true
 socials_in_search: true
-posts_in_search: true
+posts_in_search: false
 bib_search: true
 
 # Dimensions
@@ -119,13 +119,7 @@ disqus_shortname: al-folio # put your disqus shortname
 # External sources.
 # If you have blog posts published on medium.com or other external sources,
 # you can display them in your blog by adding a link to the RSS feed.
-external_sources:
-  - name: medium.com
-    rss_url: https://medium.com/@al-folio/feed
-  - name: Google Blog
-    posts:
-      - url: https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/
-        published_date: 2024-05-14
+external_sources: [] # al-folio demo feeds removed
 
 # -----------------------------------------------------------------------------
 # Newsletter
@@ -142,7 +136,7 @@ newsletter:
 
 collections:
   books:
-    output: true
+    output: false
   news:
     defaults:
       layout: post
@@ -185,6 +179,16 @@ exclude:
   - package.json
   - package-lock.json
   - _pages/about_einstein.md
+  # unused al-folio template content (kept in repo, not published)
+  - _posts/
+  - _books/
+  - _pages/blog.md
+  - _pages/books.md
+  - _pages/dropdown.md
+  - _pages/profiles.md
+  - _pages/teaching.md
+  - assets/video/
+  - venv/
   - purgecss.config.js
   - README.md
   - readme_preview/
@@ -386,7 +390,7 @@ enable_darkmode: true # enables switching between light/dark modes
 enable_navbar_social: false # enables displaying social links in the navbar on the about page
 enable_project_categories: true # enables categorization of projects into multiple categories
 enable_medium_zoom: true # enables image zoom feature (as on medium.com)
-enable_progressbar: true # enables a horizontal progress bar linked to the vertical scroll position
+enable_progressbar: false # enables a horizontal progress bar linked to the vertical scroll position
 enable_video_embedding: false # enables video embedding for bibtex entries. If false, the button opens the video link in a new window.
 
 # -----------------------------------------------------------------------------
@@ -438,7 +442,7 @@ third_party_libraries:
     version: "5.5.0"
   google_fonts:
     url:
-      fonts: "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"
+      fonts: "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
   highlightjs:
     integrity:
       css:

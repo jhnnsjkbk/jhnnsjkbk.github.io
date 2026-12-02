@@ -1,8 +1,8 @@
 ---
 layout: about
-title: about me
+title: About
 permalink: /
-subtitle: Research Scientist @ <a href='https://www.zurich.ibm.com/'>IBM Research Europe</a>
+subtitle: Member of Technical Staff @ <a href='https://www.zurich.ibm.com/'>IBM Research Europe</a>
 
 banner:
   image: central_switzerland_s2_org.jpg
@@ -28,7 +28,7 @@ latest_posts:
 
 ### Hi there, I'm Johannes!
 
-I am a **Research Scientist** within the Modeling & Algorithms for Impact team at IBM Research Europe. I co-lead work at the **intersection of deep learning, quantum computing, and physical systems**.
+I am a **Member of Technical Staff** and **Lead Research Scientist** within the Modeling & Algorithms for Impact team at IBM Research Europe. I co-lead work at the **intersection of deep learning, quantum computing, and physical systems**.
 
 In the context of **quantum computing**, I work to make quantum optimization algorithms more practical, using deep learning to reduce the classical overhead and hardware bottlenecks that currently limit them. Our recent work [learns the variational angles of QAOA]({{ '/projects/' | relative_url }}) directly from the problem instance, replacing an expensive per-instance classical optimization with a single forward pass -- validated on IBM quantum hardware. In the context of **physical systems**, I co-lead IBM Research's activities on **deep learning for our planetary system**, pretraining and scaling multimodal deep models in **collaborations with NASA, ESA, and the EU Horizon program**.
 

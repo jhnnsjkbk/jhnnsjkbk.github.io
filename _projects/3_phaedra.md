@@ -12,12 +12,6 @@ related_publications: true
 
 Accepted at **NeurIPS 2026** (main track), Phaedra introduces a new approach to discrete tokenization for physical sciences data. Trained on 2D PDE simulations, it generalizes to unseen PDEs as well as to real-world Earth observation and ERA5 weather data. This work addresses a fundamental challenge in applying modern deep learning to physical sciences: how to transform high-dimensional data into sequences that can be efficiently learned, generated, and generalized.
 
-<div class="row mt-3">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include video.liquid path="assets/img/phaedra.mp4" class="img-fluid rounded z-depth-1" controls=true autoplay=true %}
-    </div>
-</div>
-
 ### The Challenge
 
 Tokens are discrete representations that allow modern deep learning to scale by transforming high-dimensional data into sequences. However, existing tokenizers designed for realistic visual perception of images struggle to capture **both fine details and precise magnitudes** - properties that are crucial for physical sciences applications.

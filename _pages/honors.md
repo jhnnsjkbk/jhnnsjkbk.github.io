@@ -9,6 +9,10 @@ nav_order: 4
 
 ## Recognitions
 
+**Google DeepMind AI Executive Leadership Dinner (2026)**
+
+I was invited to a small, invitation-only AI executive leadership dinner with senior Google DeepMind research leadership in Paris in December 2026.
+
 
 **ESA Φ-lab: Invited Visiting Researcher (2026)**
 
@@ -16,7 +20,7 @@ I have been selected as an invited visiting researcher at the ESA Φ-lab in Apri
 
 **NASA Agency Group Award (2025)**
 
-The development team around the deep learning models of the Prithvi and INDUS family received the NASA Agency Group Award in summer 2025:
+The NASA-IBM development team for foundation models received the NASA Agency Group Award in summer 2025:
 
 > <small>*For developing AI foundational models that enhance scientific analysis, facilitating breakthrough discoveries, and exemplifying collaborative innovation, setting new standards for transparency and scientific rigor in AI development.*</small>
 

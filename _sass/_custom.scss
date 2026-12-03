@@ -386,3 +386,88 @@ html[data-theme='dark'] {
   }
 }
 // Made with Bob
+
+// Plain CV layout: no cards, no badges, simple dates and dividers
+.cv {
+  .card {
+    background: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin-top: 2rem !important;
+
+    .card-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin: 0 0 0.5rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--global-divider-color);
+    }
+
+    .list-group-item {
+      border: none !important;
+      padding: 0.6rem 0;
+
+      .badge {
+        background: none !important;
+        color: var(--global-text-color-light, #6c757d) !important;
+        font-weight: 500 !important;
+        font-size: 0.85rem;
+        text-transform: none !important;
+        text-align: left;
+        padding: 0;
+        min-width: 0 !important;
+        white-space: nowrap;
+      }
+    }
+  }
+
+  .date-column {
+    transform: none;
+    text-align: left !important;
+  }
+
+  @media (min-width: 768px) {
+    .date-column {
+      width: 140px;
+      flex: 0 0 140px;
+      max-width: 140px;
+    }
+    .date-column + div {
+      flex: 1 1 0;
+      max-width: none;
+    }
+  }
+
+  .location {
+    font-size: 0.8rem;
+    color: var(--global-text-color-light, #6c757d);
+    margin: 0.15rem 0 0;
+
+    .iconlocation { display: none; }
+  }
+
+  .badge { box-shadow: none !important; }
+
+  h6 {
+    margin: 0 0 0.1rem !important;
+    line-height: 1.4;
+    color: var(--global-text-color);
+    font-weight: 400;
+  }
+  h6.title, h6.title a {
+    font-weight: 600 !important;
+    color: var(--global-heading-color, var(--global-text-color)) !important;
+  }
+  h6.title a:hover { color: var(--global-theme-color) !important; }
+  h6:empty { display: none; }
+
+  ul.items {
+    margin: 0.3rem 0 0;
+    padding-left: 1.1rem;
+  }
+
+  @media (min-width: 768px) {
+    h6.ml-md-4, ul.items { margin-left: 0 !important; }
+  }
+}

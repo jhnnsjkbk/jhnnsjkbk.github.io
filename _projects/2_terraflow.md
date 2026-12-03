@@ -6,7 +6,7 @@ description: Multimodal, Multitemporal Representation Learning for Earth Observa
 img: assets/img/terraflow.png
 importance: 2
 category: quantization
-related_publications: true
+related_publications: false
 ---
 
 ## TerraFlow: Multimodal, Multitemporal Representation Learning for Earth Observation

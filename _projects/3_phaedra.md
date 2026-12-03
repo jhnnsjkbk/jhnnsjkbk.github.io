@@ -5,7 +5,7 @@ description: Learning high-fidelity discrete tokenization for the physical scien
 img: assets/img/phaedra.png
 importance: 3
 category: quantization
-related_publications: true
+related_publications: false
 ---
 
 ## Phaedra: Learning High-Fidelity Discrete Tokenization for the Physical Sciences

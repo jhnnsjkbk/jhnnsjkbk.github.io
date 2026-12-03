@@ -5,7 +5,7 @@ inline: true
 related_posts: false
 ---
 
-Excited to join ESA Φ-lab as visiting researcher in April-May 2026 in Frascati, Italy! :rocket: :satellite:
+Excited to join ESA Φ-lab as visiting researcher in April-May 2026 in Frascati, Italy! :rocket:
 
 
 <p style="text-align:center;">

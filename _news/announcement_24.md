@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Successfully defended my Ph.D. thesis with _summa cum laude_ (highest honors). I started a Postdoc at IBM Research Europe! :mortar_board: :star2:
+Successfully defended my Ph.D. thesis with _summa cum laude_ (highest honors). I started a Postdoc at IBM Research Europe! :mortar_board:

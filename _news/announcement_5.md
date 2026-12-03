@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Honored to receive the IBM Outstanding Accomplishment Award for my work on multimodal deep learning for Earth observation! :trophy: :satellite:
+Honored to receive the IBM Outstanding Accomplishment Award for my work on multimodal deep learning for Earth observation! :trophy:

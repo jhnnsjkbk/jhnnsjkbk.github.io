@@ -5,7 +5,7 @@ inline: true
 related_posts: false
 ---
 
-Honored to receive the VDE ITG Dissertation Award for my thesis on data-centric AI! This national-level award from one of Europe's largest technology organizations recognizes outstanding doctoral research. :trophy: :mortar_board:
+Honored to receive the VDE ITG Dissertation Award for my thesis on data-centric AI! This national-level award from one of Europe's largest technology organizations recognizes outstanding doctoral research. :trophy:
 
 
 <p style="text-align:center;">

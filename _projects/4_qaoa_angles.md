@@ -5,7 +5,7 @@ description: Replacing per-instance classical optimization in quantum approximat
 img: assets/img/qaoa_angles.png
 importance: 1
 category: quantum
-related_publications: true
+related_publications: false
 ---
 
 ## Learning Angles for Quantum Approximate Optimization

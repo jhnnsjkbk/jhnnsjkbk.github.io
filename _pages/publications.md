@@ -23,43 +23,43 @@ I also contribute to various communities as reviewer, associate editor, and trac
 
 ## Selected Recent Publications
 
-### Learning Angles for Quantum Approximate Optimization
+**Learning Angles for Quantum Approximate Optimization**  
 **Jakubik, J.**, Wittmann, I., Gaffoor, Z., Baloyi, GS, Mahlasi, C., Vos, E., Brunschwiler, T., Egger, DJ. (2026).
 **arXiv preprint** | [Paper](https://arxiv.org/abs/2610.23296)
 
 *Learning the mapping from problem instance to high-quality QAOA angles, replacing per-instance classical optimization with a single forward pass — validated on IBM quantum hardware.*
 
-### TerraMind: Large-scale Generative Multimodality for Earth Observation
+**TerraMind: Large-scale Generative Multimodality for Earth Observation**  
 **Jakubik, J.**\*, Yang, F.\*, Blumenstiel, B.\*, Scheurer, E., Sedona, R., Maurogiovanni, S., ... & Longépé, N. (2025).
 **ICCV 2025** | [Paper](https://arxiv.org/pdf/2504.11171) | [Website](https://ibm.github.io/terramind/) | [Code](https://github.com/ibm/terramind) | [HuggingFace](https://huggingface.co/ibm-esa-geospatial)
 
 *Large-scale multimodal foundation model for Earth observation combining vision and language understanding.*
 
-### Phaedra: Learning High-Fidelity Discrete Tokenization for the Physical Sciences
+**Phaedra: Learning High-Fidelity Discrete Tokenization for the Physical Sciences**  
 Lingsch, L., Kissas, G., **Jakubik, J.**, Mishra, S. (2026).
 **NeurIPS 2026** | [Paper](http://arxiv.org/pdf/2602.03915v1) | [Website](https://camlab-ethz.github.io/Phaedra/) | [Code](https://github.com/camlab-ethz/Phaedra)
 
 *Novel approach to discrete tokenization for physical sciences data, enabling high-fidelity reconstruction.*
 
-### TerraMesh-Masks: Open-Vocabulary Segmentation for Earth Observation
+**TerraMesh-Masks: Open-Vocabulary Segmentation for Earth Observation**  
 Blumenstiel, B., Devimeux, H., **Jakubik, J.**, Schindler, K. (2026).
 **NeurIPS 2026** | [Paper](https://openreview.net/forum?id=YaQSEoAs6p) | [Code](https://github.com/IBM/TerraMesh-Masks) | [HuggingFace](https://huggingface.co/datasets/ibm-esa-geospatial/TerraMesh-Masks)
 
 *Large-scale open-vocabulary segmentation dataset for Earth observation with 16M binary masks paired with nine million multimodal TerraMesh samples, enabling language-driven segmentation beyond fixed label sets.*
 
-### Quantizing Space and Time: Fusing Time Series and Images for Earth Observation
+**Quantizing Space and Time: Fusing Time Series and Images for Earth Observation**  
 Basile, G., **Jakubik, J.**, Blumenstiel, B., Brunschwiler, T., Moreno, JB. (2025).
 **arXiv preprint** | [Paper](https://arxiv.org/pdf/2510.23118)
 
 *Task-agnostic framework for multimodal fusion of time series and images for Earth observation.*
 
-### Partial Recovery of Meter-Scale Surface Weather
+**Partial Recovery of Meter-Scale Surface Weather**  
 Giezendanner, J., Yang, Q., Schmitt, E., Chandra, A., Civitarese, DS, **Jakubik, J.**, ... (2026).
 **arXiv preprint** | [Paper](https://arxiv.org/abs/2602.23146)
 
 *Deep learning-based super-resolution framework for downscaling coarse-resolution weather forecasts to meter-scale resolution.*
 
-### Local Off-Grid Weather Forecasting with Multi-Modal Earth Observation Data
+**Local Off-Grid Weather Forecasting with Multi-Modal Earth Observation Data**  
 Yang, Q., Giezendanner, J., Civitarese, DS, **Jakubik, J.**, Schmitt, E., Chandra, A., Vila, J., Hohl, D., Hill, C., Watson, C., Wang, S. (2025).
 **Journal of Advances in Modeling Earth Systems** | [Paper](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025MS005207)
 

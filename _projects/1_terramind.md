@@ -5,7 +5,7 @@ description: Large-scale Generative Multimodality for Earth Observation
 img: assets/img/terramind.png
 importance: 2
 category: earth observation
-related_publications: true
+related_publications: false
 ---
 
 ## TerraMind: Large-scale Generative Multimodality for Earth Observation

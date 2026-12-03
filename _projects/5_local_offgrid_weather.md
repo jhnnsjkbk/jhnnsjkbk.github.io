@@ -6,7 +6,7 @@ description: Multi-modal Earth observation data for weather prediction in remote
 img: assets/img/local_off_grid.png
 importance: 6
 category: weather
-related_publications: true
+related_publications: false
 ---
 
 ## Local Off-Grid Weather Forecasting

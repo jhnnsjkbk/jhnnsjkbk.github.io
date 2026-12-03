@@ -6,7 +6,7 @@ description: Fusing time series and images for Earth observation
 img: assets/img/quantizing_space_time.png
 importance: 4
 category: weather
-related_publications: true
+related_publications: false
 ---
 
 ## Quantizing Space and Time: Fusing Time Series and Images for Earth Observation

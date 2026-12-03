@@ -2,15 +2,26 @@
   "work": [
     {
       "name": "IBM Research Europe",
-      "position": "Member of Technical Staff (Lead Research Scientist), Modeling & Algorithms for Impact",
+      "position": "Member of Technical Staff and Lead Research Scientist, Modeling & Algorithms for Impact",
       "url": "https://www.zurich.ibm.com/",
-      "startDate": "2026-01-01",
+      "startDate": "2026-03-01",
       "endDate": "",
-      "summary": "Technical lead for multimodal generative modeling focusing on pretraining and scaling; co-lead for IBM Research activities on deep learning for planetary observations.",
+      "location": "Zürich, Switzerland",
       "highlights": [
-        "Technical lead for multimodal generative modeling focusing on pretraining and scaling, co-lead for IBM Research's activities on deep learning for planetary observations",
-        "Co-leading efforts at the intersection of quantum graph optimization and deep learning",
-        "Contributing to the development of deep learning models for weather and climate assessments"
+        "Leading work at the intersection of deep learning, quantum optimization, and physical systems"
+      ]
+    },
+    {
+      "name": "European Space Agency (ESA) — Φ-lab",
+      "position": "Visiting Research Scientist",
+      "url": "https://philab.esa.int/",
+      "startDate": "2026-04-01",
+      "endDate": "2026-05-31",
+      "location": "Frascati (Rome), Italy",
+      "highlights": [
+        "Rethinking learned quantization",
+        "Quantum optimization for hyperspectral band selection",
+        "Deep learning for complex-phased radar data"
       ]
     },
     {
@@ -18,11 +29,11 @@
       "position": "Research Scientist",
       "url": "https://www.zurich.ibm.com/",
       "startDate": "2025-03-01",
-      "endDate": "2025-12-31",
-      "summary": "Pretraining and scaling multi-modal deep learning models for Earth observation.",
+      "endDate": "2026-02-28",
+      "location": "Zürich, Switzerland",
       "highlights": [
-        "Pretraining and scaling multi-modal deep learning models for Earth observation",
-        "Contributing to the development of deep learning models for weather and climate assessments and quantum optimization algorithms"
+        "Leading multimodal generative modeling focusing on pretraining and scaling; co-lead for IBM Research's activities on deep learning for planetary observations",
+        "Contributing to the development of deep learning models for weather and climate assessments"
       ]
     },
     {
@@ -30,12 +41,11 @@
       "position": "Postdoctoral Researcher",
       "url": "https://www.zurich.ibm.com/",
       "startDate": "2024-01-01",
-      "endDate": "2025-02-28",
-      "summary": "Led research on pretraining and scaling multi-modal deep learning models for Earth observation.",
+      "endDate": "2025-03-31",
+      "location": "Zürich, Switzerland",
       "highlights": [
-        "Pretraining and scaling multi-modal deep learning models",
-        "Deep learning for weather and climate assessments",
-        "Deep Learning for Quantum Optimization Algorithms"
+        "Pretraining and scaling multi-modal deep learning models for Earth observation; finetuning deep learning models for weather and climate assessments",
+        "Learning angles for quantum approximate optimization (voluntary project)"
       ]
     },
     {
@@ -44,49 +54,64 @@
       "url": "https://www.zurich.ibm.com/",
       "startDate": "2022-10-01",
       "endDate": "2023-12-31",
-      "summary": "Research on self-supervised deep learning for Earth observation and domain adaptation techniques.",
+      "location": "Zürich, Switzerland",
       "highlights": [
-        "Self-supervised deep learning for Earth observation",
-        "Domain adaptation for natural hazard detection",
-        "Voluntary research projects during PhD"
+        "Foundation models for Earth observation with NASA"
       ]
     },
     {
       "name": "Karlsruhe Institute of Technology (KIT)",
-      "position": "Research Associate & PhD Candidate",
-      "url": "https://www.kit.edu/english/index.php",
-      "startDate": "2020-10-01",
+      "position": "Research Associate, Applied AI in Services Lab",
+      "url": "https://www.kit.edu/",
+      "startDate": "2020-11-01",
       "endDate": "2023-12-31",
-      "summary": "Research on applied machine learning and deep learning with focus on data-centric AI.",
+      "location": "Karlsruhe, Germany",
       "highlights": [
-        "Teaching: Artificial Intelligence in Service Systems",
-        "Ph.D. thesis on Data-Centric AI (summa cum laude)",
-        "Published 15+ papers at top conferences"
+        "Ph.D. in Applied Deep Learning (summa cum laude) — thesis “Data-Centric Artificial Intelligence: Foundations and Methods for Deep Learning”",
+        "Awarded as one of the most outstanding theses in Germany in 2024 by the Association for Electrical, Electronic & Information Technologies (VDE)",
+        "Teaching: “Artificial Intelligence in Service Systems — Applications in Computer Vision”"
+      ]
+    },
+    {
+      "name": "Porsche AG",
+      "position": "Machine Learning Intern, Porsche Motorsport",
+      "startDate": "2019-10-01",
+      "endDate": "2020-01-31",
+      "location": "Weissach, Germany",
+      "highlights": [
+        "Computer vision and speech recognition projects for Porsche Formula E"
+      ]
+    },
+    {
+      "name": "d-fine",
+      "position": "Visiting Consultant, Quantitative Finance",
+      "startDate": "2019-04-01",
+      "endDate": "2019-05-31",
+      "location": "Frankfurt am Main, Germany",
+      "highlights": [
+        "Named entity recognition in S&P 500 business reports"
       ]
     },
     {
       "name": "Karlsruhe Institute of Technology (KIT)",
-      "position": "Research & Teaching Assistant",
-      "url": "https://www.kit.edu/english/index.php",
-      "startDate": "2017-04-01",
+      "position": "Student Jobs in Research and Teaching",
+      "url": "https://www.kit.edu/",
+      "startDate": "2017-10-01",
       "endDate": "2019-02-28",
-      "summary": "Teaching assistant for Operations Research and Statistics; student research on ML and RL.",
+      "location": "Karlsruhe, Germany",
       "highlights": [
-        "Teaching Assistant for Operations Research and Statistics",
-        "Student Research Assistant on Machine Learning and Reinforcement Learning"
+        "Research on reinforcement learning in manufacturing",
+        "Teaching of statistics and mathematical optimization"
       ]
     },
     {
-      "name": "Industry Internships",
-      "position": "Various Positions",
-      "url": "",
+      "name": "EnBW",
+      "position": "Intern and Working Student",
       "startDate": "2016-09-01",
-      "endDate": "2020-01-31",
-      "summary": "Multiple internships in Formula E, Quant Finance, and Energy sectors.",
+      "endDate": "2017-07-31",
+      "location": "Karlsruhe, Germany",
       "highlights": [
-        "Porsche Motorsports: AI for Formula E performance optimization",
-        "d-fine: NLP in S&P 500 business reports",
-        "EnBW AG: NLP for customer interaction categorization"
+        "Natural language processing and statistical analyses for customer relations"
       ]
     }
   ],

@@ -1,5 +1,9 @@
 <ul class="card-text font-weight-light list-group list-group-flush">
   {% assign work = data[1] | sort: 'startDate' | reverse %}
+  {% comment %} ongoing roles (no end date) first, then the rest by start date {% endcomment %}
+  {% assign ongoing = work | where: 'endDate', '' %}
+  {% assign past = work | where_exp: 'w', "w.endDate != ''" %}
+  {% assign work = ongoing | concat: past %}
   {% for content in work %}
     <li class="list-group-item">
       <div class="row">

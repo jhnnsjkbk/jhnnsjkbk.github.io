@@ -17,7 +17,7 @@ Together with a range of amazing co-authors, I have published
 
 For a complete and up-to-date list of publications, please visit my [Google Scholar profile](https://scholar.google.com/citations?user=Bz3X5pQAAAAJ&hl=en).
 
-I also contribute to various communities as reviewer, associate editor, and track chair including conferences like NeurIPS, AAAI, ECML, and journals like the Journal of Artificial Intelligence Research.
+I also contribute to various communities as reviewer, associate editor, and track chair including conferences like NeurIPS, ICLR, CVPR, and journals like the Journal of Artificial Intelligence Research.
 
 ---
 

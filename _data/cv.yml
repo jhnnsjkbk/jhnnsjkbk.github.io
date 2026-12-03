@@ -4,74 +4,88 @@
     - name: Full Name
       value: Johannes Jakubik
     - name: Role
-      value: Member of Technical Staff (Lead Research Scientist) — Modeling & Algorithms for Impact
+      value: Member of Technical Staff and Lead Research Scientist — Modeling & Algorithms for Impact
     - name: Location
       value: Zürich, Switzerland
 
 - title: Experience
   type: time_table
   contents:
-    - title: Member of Technical Staff (Lead Research Scientist)
+    - title: Member of Technical Staff and Lead Research Scientist
       institution: IBM Research Europe — Modeling & Algorithms for Impact
-      year: January 2026 – ongoing
+      year: March 2026 – ongoing
       location: Zürich, Switzerland
       description:
-        - Co‑leading work at the intersection of deep learning, quantum computing, and physical systems.
-        - Deep learning to reduce classical overhead in quantum optimization (e.g., learned QAOA angles validated on IBM quantum hardware).
-        - Co‑lead for IBM Research activities on deep learning for our planetary system with NASA, ESA, and the EU Horizon program.
+        - Leading work at the intersection of deep learning, quantum optimization, and physical systems.
+
+    - title: Visiting Research Scientist
+      institution: European Space Agency (ESA) — Φ-lab
+      year: April 2026 – May 2026
+      location: Frascati (Rome), Italy
+      description:
+        - Rethinking learned quantization.
+        - Quantum optimization for hyperspectral band selection.
+        - Deep learning for complex-phased radar data.
 
     - title: Research Scientist
       institution: IBM Research Europe
-      year: March 2025 – December 2025
+      year: March 2025 – February 2026
       location: Zürich, Switzerland
       description:
-        - Technical lead for multimodal generative modeling focusing on pretraining and scaling; co‑lead for IBM Research activities on deep learning for planetary observations.
-        - Co‑leading efforts at the intersection of quantum graph optimization and deep learning.
-        - Contributing to deep learning models for weather and climate assessments.
+        - Leading multimodal generative modeling focusing on pretraining and scaling; co‑lead for IBM Research's activities on deep learning for planetary observations.
+        - Contributing to the development of deep learning models for weather and climate assessments.
 
     - title: Postdoctoral Researcher
       institution: IBM Research Europe
-      year: January 2024 – February 2025
+      year: January 2024 – March 2025
       location: Zürich, Switzerland
       description:
-        - Led research on pretraining and scaling multi‑modal deep learning models for Earth observation.
-        - Contributed to development of deep learning models for weather and climate assessments.
-        - Deep Learning for Quantum Optimization Algorithms (voluntary internal project).
+        - Pretraining and scaling multi‑modal deep learning models for Earth observation; finetuning deep learning models for weather and climate assessments.
+        - Learning angles for quantum approximate optimization (voluntary project).
 
     - title: Visiting Researcher
       institution: IBM Research Europe
       year: October 2022 – December 2023
       location: Zürich, Switzerland
       description:
-        - Self‑supervised deep learning for Earth observation.
-        - Domain adaptation techniques for detection of natural hazards.
-        - Work conducted as voluntary projects during PhD.
+        - Foundation models for Earth observation with NASA.
 
-    - title: Research Associate & PhD Candidate in Machine Learning & Information Systems
+    - title: Research Associate, Applied AI in Services Lab
       institution: Karlsruhe Institute of Technology (KIT)
-      year: October 2020 – December 2023
+      year: November 2020 – December 2023
       location: Karlsruhe, Germany
       description:
-        - Research on applied machine learning and deep learning.
+        - Ph.D. in Applied Deep Learning (summa cum laude) — thesis “Data‑Centric Artificial Intelligence: Foundations and Methods for Deep Learning”.
+        - Awarded as one of the most outstanding theses in Germany in 2024 by the Association for Electrical, Electronic & Information Technologies (VDE).
         - Teaching: “Artificial Intelligence in Service Systems — Applications in Computer Vision”.
-        - Thesis: “Data‑Centric Artificial Intelligence -- Foundations and Methods for Deep Learning” (summa cum laude).
 
-    - title: Research & Teaching Assistant
+    - title: Machine Learning Intern, Porsche Motorsport
+      institution: Porsche AG
+      year: October 2019 – January 2020
+      location: Weissach, Germany
+      description:
+        - Computer vision and speech recognition projects for Porsche Formula E.
+
+    - title: Visiting Consultant, Quantitative Finance
+      institution: d-fine
+      year: April 2019 – May 2019
+      location: Frankfurt am Main, Germany
+      description:
+        - Named entity recognition in S&P 500 business reports.
+
+    - title: Student Jobs in Research and Teaching
       institution: Karlsruhe Institute of Technology (KIT)
-      year: April 2017 – February 2019
+      year: October 2017 – February 2019
       location: Karlsruhe, Germany
       description:
-        - Teaching Assistant for Operations Research and Statistics.
-        - Student Research Assistant on Machine Learning and Reinforcement Learning.
+        - Research on reinforcement learning in manufacturing; teaching of statistics and mathematical optimization.
 
-    - title: Undergrad Internships (Industry)
-      institution: Multiple (Germany)
-      year: September 2016 – January 2020
-      location: Multiple locations, Germany
+    - title: Intern and Working Student
+      institution: EnBW
+      year: September 2016 – July 2017
+      location: Karlsruhe, Germany
       description:
-        - Formula E (Porsche Motorsports): AI‑based applications for performance optimization.
-        - Quant Finance Consulting (d‑fine): Natural Language Processing in S&P 500 business reports.
-        - Energy (EnBW AG): NLP to categorize customer interactions.
+        - Natural language processing and statistical analyses for customer relations.
 
 - title: Education
   type: time_table

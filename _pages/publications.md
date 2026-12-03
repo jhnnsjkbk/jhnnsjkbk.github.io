@@ -53,12 +53,6 @@ Basile, G., **Jakubik, J.**, Blumenstiel, B., Brunschwiler, T., Moreno, JB. (202
 
 *Task-agnostic framework for multimodal fusion of time series and images for Earth observation.*
 
-**Partial Recovery of Meter-Scale Surface Weather**  
-Giezendanner, J., Yang, Q., Schmitt, E., Chandra, A., Civitarese, DS, **Jakubik, J.**, ... (2026).
-**arXiv preprint** | [Paper](https://arxiv.org/abs/2602.23146)
-
-*Deep learning-based super-resolution framework for downscaling coarse-resolution weather forecasts to meter-scale resolution.*
-
 **Local Off-Grid Weather Forecasting with Multi-Modal Earth Observation Data**  
 Yang, Q., Giezendanner, J., Civitarese, DS, **Jakubik, J.**, Schmitt, E., Chandra, A., Vila, J., Hohl, D., Hill, C., Watson, C., Wang, S. (2025).
 **Journal of Advances in Modeling Earth Systems** | [Paper](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025MS005207)
@@ -205,10 +199,6 @@ Gilch, L., Wittmann, I., Nitsche, M., **Jakubik, J.**, Ewald, A., Brunschwiler, 
 **Spectral Gaps and Spatial Priors: Studying Hyperspectral Downstream Adaptation Using TerraMind**
 Leonardi, JA, **Jakubik, J.**, Fraccaro, P., Brovelli, MA. (2026).  
 **ICLR'26 (ML4RS)**
-
-**Partial Recovery of Meter-Scale Surface Weather**
-Giezendanner, J., Yang, Q., Schmitt, E., Chandra, A., Civitarese, DS, **Jakubik, J.**, et al. (2026).  
-**arXiv preprint arXiv:2602.23146**
 
 **Phaedra: Learning High-Fidelity Discrete Tokenization for the Physical Sciences**
 Lingsch, L., Kissas, G., **Jakubik, J.**, Mishra, S. (2026).  
